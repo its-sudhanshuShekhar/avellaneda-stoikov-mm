@@ -14,6 +14,11 @@ Across 500 Monte Carlo simulations, the Avellaneda-Stoikov strategy achieves a *
 ![Single Session Comparison](single_session_comparison.png)
 ![Monte Carlo PnL Distribution](monte_carlo_pnl.png)
 
+## Risk Aversion ($\gamma$) Sensitivity
+Sweeping $\gamma \in [0.01, 1.0]$ illustrates the core market-making trade-off: higher risk aversion tightens inventory control at the cost of lower expected PnL due to wider spreads and fewer fills.
+
+![Gamma Sensitivity Analysis](gamma_sensitivity.png)
+
 ## How to Run
 ```bash
 pip install -r requirements.txt
