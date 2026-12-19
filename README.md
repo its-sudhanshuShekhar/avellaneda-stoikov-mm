@@ -24,7 +24,7 @@ Across 500 Monte Carlo simulations, the Avellaneda-Stoikov strategy achieves a *
 | **0.50** | 42.44 | 5.45 | 7.78 | 1.97 |
 | **1.00** | 27.25 | 4.50 | 6.06 | 1.70 |
 
-*Increasing $\gamma$ from `0.01` to `1.00` cuts terminal inventory standard deviation by **62.4%** (4.52 $\to$ 1.70 shares), with risk-adjusted returns peaking at **$\gamma = 0.25$ (Sharpe: 9.05)** before wider spreads overly suppress fill volume.*
+*Increasing $\gamma$ from `0.01` to `1.00` reduces terminal inventory standard deviation by **62.4%** (4.52 $\to$ 1.70 shares) and cuts PnL standard deviation in half ($9.08 $\to$ $4.50). Note: Results are from a stylized simulation without adverse selection, fees, or discrete tick constraints.*
 Sweeping $\gamma \in [0.01, 1.0]$ illustrates the core market-making trade-off: higher risk aversion tightens inventory control at the cost of lower expected PnL due to wider spreads and fewer fills.
 
 ![Gamma Sensitivity Analysis](gamma_sensitivity.png)
