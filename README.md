@@ -15,6 +15,16 @@ Across 500 Monte Carlo simulations, the Avellaneda-Stoikov strategy achieves a *
 ![Monte Carlo PnL Distribution](monte_carlo_pnl.png)
 
 ## Risk Aversion ($\gamma$) Sensitivity
+| Risk Aversion ($\gamma$) | Mean PnL ($) | PnL Std Dev ($) | Sharpe-like Ratio | Final Inventory Std (Shares) |
+| :--- | :---: | :---: | :---: | :---: |
+| **0.01** | 60.13 | 9.08 | 6.62 | 4.52 |
+| **0.05** | 58.99 | 7.30 | 8.08 | 3.07 |
+| **0.10** | 57.13 | 6.67 | 8.57 | 2.66 |
+| **0.25** | **51.49** | **5.69** | **9.05** | **2.27** |
+| **0.50** | 42.44 | 5.45 | 7.78 | 1.97 |
+| **1.00** | 27.25 | 4.50 | 6.06 | 1.70 |
+
+*Increasing $\gamma$ from `0.01` to `1.00` cuts terminal inventory standard deviation by **62.4%** (4.52 $\to$ 1.70 shares), with risk-adjusted returns peaking at **$\gamma = 0.25$ (Sharpe: 9.05)** before wider spreads overly suppress fill volume.*
 Sweeping $\gamma \in [0.01, 1.0]$ illustrates the core market-making trade-off: higher risk aversion tightens inventory control at the cost of lower expected PnL due to wider spreads and fewer fills.
 
 ![Gamma Sensitivity Analysis](gamma_sensitivity.png)
